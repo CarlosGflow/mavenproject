@@ -91,20 +91,7 @@ public class NewJFrame extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
-       String ruta=" ";
-       JFileChooser jfile = new JFileChooser();
-        FileNameExtensionFilter filtrado = new FileNameExtensionFilter("jpg","png","JPG", "PNG");
-        jfile.setFileFilter(filtrado);
-       int respuesta = jfile.showOpenDialog(this);
-       if(respuesta == JFileChooser.APPROVE_OPTION ){
-           ruta=jfile.getSelectedFile().getPath();
-           Image imagen = new ImageIcon(ruta).getImage();
-           ImageIcon imc = new ImageIcon(imagen.getScaledInstance(jLabel1.getWidth(), jLabel1.getHeight(), Image.SCALE_SMOOTH));
-           jLabel1.setIcon(imc);
-           
-           
-        }
-       
+    FileChoos
     }//GEN-LAST:event_jButton1ActionPerformed
 
     /**
